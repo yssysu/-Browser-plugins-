@@ -8,8 +8,8 @@
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=tampermonkey.net
 // @grant        none
 // @license      MIT
-// @downloadURL  https://github.com/yssysu/-Browser-plugins-/open in new page.user.js
-// @updateURL    https://github.com/yssysu/-Browser-plugins-/open in new page.user.js
+// @downloadURL  https://github.com/yssysu/-Browser-plugins-/blob/main/open%20in%20new%20page.user.js
+// @updateURL    https://github.com/yssysu/-Browser-plugins-/blob/main/open%20in%20new%20page.user.js
  
 // ==/UserScript==
  
